@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <img alt="python" src="https://img.shields.io/badge/language-Python-3776ab">
-  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-webcam-1f6f8b">
-  <img alt="dlib" src="https://img.shields.io/badge/dlib-68%20landmarks-5d6670">
+  <a href="https://www.python.org/"><img alt="python" src="https://img.shields.io/badge/language-Python-3776ab"></a>
+  <a href="https://opencv.org/"><img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-webcam-1f6f8b"></a>
+  <a href="http://dlib.net/"><img alt="dlib" src="https://img.shields.io/badge/dlib-68%20landmarks-5d6670"></a>
 </p>
 
 # Drowsiness Detection
