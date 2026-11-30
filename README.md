@@ -1,3 +1,16 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png">
+    <img alt="drowsiness-detect: real-time drowsiness alert from facial landmarks and the eye aspect ratio" src="docs/banner-light.png" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <img alt="python" src="https://img.shields.io/badge/language-Python-3776ab">
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-webcam-1f6f8b">
+  <img alt="dlib" src="https://img.shields.io/badge/dlib-68%20landmarks-5d6670">
+</p>
+
 # Drowsiness Detection
 
 Real-time drowsiness detection from a webcam. The program tracks both eyes with
